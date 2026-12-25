@@ -24,7 +24,7 @@ py egit.py
 
 ## Türkçe neden daha çok token yiyor?
 
-Tokenizer genelde İngilizce kelimeleri tanıdığı için biz Türkçe bir kelime yazdığımız zaman yabancı kalıyor ve tabii ki de Türkçe alfabesinden gelen ş, ç, ğ, ı gibi harfler de onun için ekstra bir parçayı ifade ediyor. Aynı zamanda Türkçe sondan eklemeli bir dil. Sona farklı ekler ekleyerek anlamı farklı yerlere çekebiliyorsunuz. Bu yüzden bir kökün çok fazla farklı hali oluyor. Tokenizerde hepsini ezberleyemeyeceğinden köklere ve eklere bölüyor. Bu da dolaylı olarak daha çok token yemesine sebep oluyor.
+Tokenizer genelde İngilizce kelimeleri tanıdığı için biz Türkçe bir kelime yazdığımız zaman yabancı kalıyor ve tabii ki de Türkçe alfabesinden gelen ş, ç, ğ, ı gibi harfler de onun için ekstra bir parçayı ifade ediyor. Aynı zamanda Türkçe sondan eklemeli bir dil. Sona farklı ekler ekleyerek anlamı farklı yerlere çekebiliyorsunuz. Bu yüzden bir kökün çok fazla farklı hali oluyor. Tokenizer hepsini ezberleyemeyeceğinden köklere ve eklere bölüyor. Bu da dolaylı olarak daha çok token yemesine sebep oluyor.
 
 ## Ne öğrendim
 
